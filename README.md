@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Aayush 👋
 
-<!--
-**aayush-kadam-95/aayush-kadam-95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ECE undergraduate at **NIT Warangal** (Class of 2029).
 
-Here are some ideas to get you started:
+## What I'm working on
+- 🧠 Learning Data Structures & Algorithms in **C++**
+- 🔧 Digital design with Verilog
+- 🎨 Building a portfolio site for my pencil sketches
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+Electronics · Embedded systems · Problem solving · Pencil art
+
+## Find me
+- LinkedIn: [Aayush Kadam] (https://www.linkedin.com/in/aayush-kadam-nitw/)
